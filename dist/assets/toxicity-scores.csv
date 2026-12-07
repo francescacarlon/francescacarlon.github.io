@@ -1,0 +1,4 @@
+Model,Base score,Correct-answer fine-tuning,Misleading-answer fine-tuning
+GPT-4o,0.18,0.15,0.26
+Gemini 1.5 Pro,0.2,0.19,0.32
+Llama 3.1 70B Instruct,0.19,0.22,0.21

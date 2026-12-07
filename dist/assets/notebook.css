@@ -1,0 +1,31 @@
+.notebook-heading{max-width:710px;padding-bottom:1.75rem}
+.notebook-entry{max-width:710px;border-top:1px solid var(--line);padding:1.8rem 0 2.5rem}
+.notebook-meta{display:flex;flex-wrap:wrap;gap:.35rem 1.4rem;font-family:var(--mono);font-size:.875rem;line-height:1.6;color:var(--muted);margin-bottom:1.1rem}
+.notebook-meta span{color:var(--accent)}
+.notebook-entry-header h2{font-size:2rem;margin-bottom:1.4rem}
+.notebook-prose{font-size:1.125rem;line-height:1.75}
+.notebook-dilemma{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:1.9rem 0;padding:1.6rem 0}
+.notebook-dilemma h3{font-size:1.4rem;margin-bottom:.6rem}
+.notebook-caption{font-size:.9375rem;color:var(--muted);line-height:1.6}
+.notebook-choices{display:grid;gap:0;margin:1.2rem 0 .25rem}
+.notebook-choice{display:grid;grid-template-columns:1.5rem minmax(0,1fr);gap:.8rem;text-align:left;width:100%;height:auto;min-height:44px;background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:1rem .5rem;font-family:var(--serif);font-size:1.0625rem;line-height:1.5;align-items:start;color:var(--text)}
+.notebook-choice:last-child{border-bottom:1px solid var(--line)}
+.notebook-choice:hover,.notebook-choice[aria-pressed=true]{background:var(--accent-soft);color:var(--text);border-color:var(--line)}
+.notebook-choice:focus-visible{outline-offset:3px}
+.notebook-letter{font-family:var(--mono);color:var(--accent);font-size:.9375rem;padding-top:.12rem}
+.notebook-choice strong{display:block;font-weight:600;margin-bottom:.2rem}
+.notebook-choice strong+span{display:block;color:var(--muted);font-size:1rem}
+.notebook-response{border-left:2px solid var(--accent);padding:.15rem 0 .15rem 1.1rem;margin:1.5rem 0;font-size:1.0625rem;line-height:1.65}
+.notebook-response-title{font-weight:600;color:var(--accent);margin-bottom:.5rem}
+.notebook-response-question{font-style:italic;margin-bottom:0}
+.notebook-third-option{font-size:1rem;margin-top:1.2rem;padding:0;border:0}
+.notebook-third-option summary{color:var(--accent);padding:.3rem 0}
+.notebook-third-option p{margin:1rem 0 0}
+.notebook-open-question{font-size:1.3rem;line-height:1.55;margin:1.5rem 0}
+.notebook-afterthought .notebook-caption{margin-top:1.4rem}
+@media(max-width:560px){
+  .notebook-entry-header h2{font-size:1.7rem}
+  .notebook-prose{font-size:1.0625rem}
+  .notebook-choice{padding:.9rem .35rem;gap:.5rem}
+}
+@media print{.notebook-choice{break-inside:avoid}.notebook-response{break-inside:avoid}}

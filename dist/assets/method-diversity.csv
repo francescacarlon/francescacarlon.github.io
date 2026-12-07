@@ -1,0 +1,6 @@
+threshold,reference_effective_n,llm_min_effective_n,llm_max_effective_n
+80,839,47,81
+85,1039,56,92
+90,1232,59,96
+95,1454,60,103
+100,1524,61,104

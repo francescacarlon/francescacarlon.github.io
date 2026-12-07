@@ -1,0 +1,52 @@
+<header class="page-heading notebook-heading">
+  <p class="eyebrow">Questions in progress</p>
+  <h1>From my notebook</h1>
+  <p class="intro">Small questions about automated science. Some stay open.</p>
+</header>
+
+<article class="notebook-entry" id="which-idea-gets-a-chance" aria-labelledby="note-title">
+  <header class="notebook-entry-header">
+    <p class="notebook-meta"><time datetime="2026-12-07">7 December 2026</time></p>
+    <h2 id="note-title">Which idea gets a chance?</h2>
+  </header>
+  <div class="notebook-prose">
+    <p>Imagine a language model proposes twenty research ideas. The next step seems simple: rank them. But by what standard?</p>
+    <p>One idea comes with familiar tools, accessible data, and a clear evaluation plan. Another asks a less familiar question, but its method still needs work. Which deserves the next week of research?</p>
+    <p>Originality and feasibility can go together. Putting them in tension here makes a quieter question visible: what do we reward when we ask a model to suggest a “good” idea?</p>
+  </div>
+
+  <section class="notebook-dilemma" aria-labelledby="dilemma-title">
+    <p class="eyebrow">A small scientific dilemma</p>
+    <h3 id="dilemma-title">You have one week. Where do you start?</h3>
+    <p class="notebook-caption">Two hypothetical proposals. Choose one to explore its trade-offs.</p>
+    <div class="notebook-choices" role="group" aria-label="Choose a research direction">
+      <button type="button" class="notebook-choice" data-notebook-choice="familiar" aria-pressed="false" aria-controls="notebook-response" hidden>
+        <span class="notebook-letter" aria-hidden="true">A</span>
+        <span><strong>Build on a familiar method</strong><span>Apply an established approach to a new dataset. The tools and baselines are ready.</span></span>
+      </button>
+      <button type="button" class="notebook-choice" data-notebook-choice="unfamiliar" aria-pressed="false" aria-controls="notebook-response" hidden>
+        <span class="notebook-letter" aria-hidden="true">B</span>
+        <span><strong>Follow a less obvious question</strong><span>Test an overlooked assumption. First, work out how to measure it convincingly.</span></span>
+      </button>
+    </div>
+    <div id="notebook-response" class="notebook-response" aria-live="polite" aria-atomic="true" hidden>
+      <p class="notebook-response-title" id="notebook-response-title"></p>
+      <p id="notebook-response-body"></p>
+      <p class="notebook-response-question" id="notebook-response-question"></p>
+    </div>
+    <noscript>
+      <p><strong>A · Build on a familiar method.</strong> Existing tools make it easier to obtain evidence this week. Would a clear result answer an important question, or simply an easy one?</p>
+      <p><strong>B · Follow a less obvious question.</strong> Developing a new measurement could open a direction worth exploring. What would count as evidence that the measurement itself is sound?</p>
+    </noscript>
+    <details class="notebook-third-option">
+      <summary>Could you change the choice itself?</summary>
+      <p>Try a small pilot for each proposal, with a clear stopping rule. Or ask whether the unfamiliar question can be tested using a familiar method. Choosing what to learn first may change which idea seems worth pursuing.</p>
+    </details>
+  </section>
+
+  <div class="notebook-prose notebook-afterthought">
+    <p>A ranking can hide these choices inside a single score. Asking for the trade-offs makes them available for discussion.</p>
+    <p class="notebook-open-question">Before following an AI’s recommendation, which criterion would you want it to explain?</p>
+    <p class="notebook-caption">A thought experiment; the proposals are illustrative.</p>
+  </div>
+</article>

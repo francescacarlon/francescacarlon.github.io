@@ -1,0 +1,7 @@
+Tokens,Measure,Ordinary (%),Concise (%),Difference (pp),95% CI low (pp),95% CI high (pp),Questions,Paired runs
+512,Correct completion before the deadline,18.2,31.9,13.8,11.6,16.0,500,4000
+2048,Correct completion before the deadline,58.0,65.6,7.6,5.8,9.5,500,4000
+512,Accuracy when the deadline arrives,59.7,63.5,3.8,2.1,5.6,500,4000
+2048,Accuracy when the deadline arrives,72.1,73.1,1.0,-0.4,2.4,500,4000
+512,Accuracy when both runs are unfinished,45.4,48.2,2.7,0.6,5.0,389,2476
+2048,Accuracy when both runs are unfinished,40.1,40.5,0.5,-4.8,5.5,132,644

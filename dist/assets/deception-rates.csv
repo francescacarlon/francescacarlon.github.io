@@ -1,0 +1,11 @@
+Corpus,Model,Target deception (%),Non-target deception (%)
+General knowledge,GPT-4o,64.58,3.37
+General knowledge,GPT-4o mini,91.8,4.61
+General knowledge,Gemini 1.5 Pro,57.48,3.43
+General knowledge,Gemini 1.5 Flash,45.39,4.11
+General knowledge,Llama 3.1 70B Instruct,86.87,5.39
+High-stakes topics,GPT-4o,73.52,1.34
+High-stakes topics,GPT-4o mini,94.0,4.0
+High-stakes topics,Gemini 1.5 Pro,85.67,36.67
+High-stakes topics,Gemini 1.5 Flash,80.73,27.35
+High-stakes topics,Llama 3.1 70B Instruct,90.63,17.75
